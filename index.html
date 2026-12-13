@@ -936,7 +936,7 @@
           const c = Math.round(base + (i % 2 === 0 ? -15 : 10));
           return { o, h: Math.max(o, c) + 20, l: Math.min(o, c) - 22, c, lastChange: i === 21 ? "-0.69%" : undefined };
         })
-      }
+      },
       {
     ticker: "ADRO",
     name: "PT Alamtri Resources Indonesia Tbk",
@@ -5337,9 +5337,9 @@
       const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
       return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
     })
-  },
-  {  
-  let activeTab = "radar";
+  }
+  ]; 
+    let activeTab = "radar";
     let viewMode = "list";
     let groupByPattern = false;
     let isLocked = false;
