@@ -937,9 +937,4409 @@
           return { o, h: Math.max(o, c) + 20, l: Math.min(o, c) - 22, c, lastChange: i === 21 ? "-0.69%" : undefined };
         })
       }
-    ];
-
-    let activeTab = "radar";
+      {
+    ticker: "ADRO",
+    name: "PT Alamtri Resources Indonesia Tbk",
+    price: 2490,
+    changePct: 3.3,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.65x",
+    demandText: "Demand 2400-2460",
+    bosText: "BOS Bullish @ 2475",
+    chartTag: "BSJP MOMENTUM · UPTREND",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 2620, tp1: 2550, buy: 2460, sl: 2370 },
+    zones: { demand: [2400, 2460], supply: [2570, 2630] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2350 + i * 6.5 + Math.sin(i * 0.7) * 16;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 11 : -7));
+      return { o, h: Math.max(o, c) + 13, l: Math.min(o, c) - 13, c };
+    })
+  },
+  {
+    ticker: "PTBA",
+    name: "PT Bukit Asam Tbk",
+    price: 2810,
+    changePct: 2.6,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 2720-2780",
+    bosText: "BOS Bullish @ 2795",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2940, tp1: 2875, buy: 2780, sl: 2690 },
+    zones: { demand: [2720, 2780], supply: [2890, 2950] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2670 + i * 6.5 + Math.sin(i * 0.7) * 15;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 10 : -6));
+      return { o, h: Math.max(o, c) + 12, l: Math.min(o, c) - 12, c };
+    })
+  },
+  {
+    ticker: "MEDC",
+    name: "PT Medco Energi Internasional Tbk",
+    price: 1345,
+    changePct: 4.1,
+    trendLabel: "UPTREND (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.70x",
+    demandText: "Demand 1280-1320",
+    bosText: "BOS Bullish @ 1335",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1430, tp1: 1385, buy: 1320, sl: 1255 },
+    zones: { demand: [1280, 1320], supply: [1395, 1440] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1235 + i * 5 + Math.sin(i * 0.7) * 12;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 8 : -5));
+      return { o, h: Math.max(o, c) + 10, l: Math.min(o, c) - 10, c };
+    })
+  },
+  {
+    ticker: "CUAN",
+    name: "PT Petrindo Jaya Kreasi Tbk",
+    price: 7850,
+    changePct: 5.4,
+    trendLabel: "UPTREND (79)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 90,
+    rr: "1.80x",
+    demandText: "Demand 7500-7700",
+    bosText: "BOS Bullish @ 7800",
+    chartTag: "BSJP MOMENTUM · PREMIUM",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 8300, tp1: 8075, buy: 7700, sl: 7400 },
+    zones: { demand: [7500, 7700], supply: [8125, 8350] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 7350 + i * 24 + Math.sin(i * 0.7) * 55;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 35 : -22));
+      return { o, h: Math.max(o, c) + 45, l: Math.min(o, c) - 45, c };
+    })
+  },
+  {
+    ticker: "PTRO",
+    name: "PT Petrosea Tbk",
+    price: 16850,
+    changePct: 4.8,
+    trendLabel: "UPTREND (78)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 89,
+    rr: "1.75x",
+    demandText: "Demand 16150-16550",
+    bosText: "BOS Bullish @ 16750",
+    chartTag: "BSJP MOMENTUM · UPTREND",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 17750, tp1: 17300, buy: 16550, sl: 15950 },
+    zones: { demand: [16150, 16550], supply: [17400, 17850] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 15800 + i * 48 + Math.sin(i * 0.7) * 110;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 70 : -45));
+      return { o, h: Math.max(o, c) + 90, l: Math.min(o, c) - 90, c };
+    })
+  },
+  {
+    ticker: "ENRG",
+    name: "PT Energi Mega Persada Tbk",
+    price: 248,
+    changePct: 4.2,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 86,
+    rr: "1.65x",
+    demandText: "Demand 234-242",
+    bosText: "BOS Bullish @ 246",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 268, tp1: 258, buy: 242, sl: 230 },
+    zones: { demand: [234, 242], supply: [260, 270] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 220 + i * 1.3 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "DEWA",
+    name: "PT Darma Henwa Tbk",
+    price: 96,
+    changePct: 6.7,
+    trendLabel: "UPTREND (80)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 91,
+    rr: "1.90x",
+    demandText: "Demand 88-93",
+    bosText: "BOS Bullish @ 95",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 106, tp1: 101, buy: 93, sl: 86 },
+    zones: { demand: [88, 93], supply: [102, 108] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 82 + i * 0.65 + Math.sin(i * 0.7) * 2.5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "BIPI",
+    name: "PT Astrindo Nusantara Infrastruktur Tbk",
+    price: 82,
+    changePct: 3.8,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 76-80",
+    bosText: "CHoCH Bullish @ 81",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 90, tp1: 86, buy: 80, sl: 74 },
+    zones: { demand: [76, 80], supply: [87, 91] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 73 + i * 0.4 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "RAJA",
+    name: "PT Rukun Raharja Tbk",
+    price: 1640,
+    changePct: 2.9,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1575-1615",
+    bosText: "BOS Bullish @ 1630",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1730, tp1: 1685, buy: 1615, sl: 1550 },
+    zones: { demand: [1575, 1615], supply: [1695, 1740] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1530 + i * 5 + Math.sin(i * 0.7) * 13;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 8 : -5));
+      return { o, h: Math.max(o, c) + 11, l: Math.min(o, c) - 11, c };
+    })
+  },
+  {
+    ticker: "DOID",
+    name: "PT Delta Dunia Makmur Tbk",
+    price: 685,
+    changePct: 3.1,
+    trendLabel: "UPTREND (70)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 650-670",
+    bosText: "CHoCH Bullish @ 680",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 730, tp1: 705, buy: 670, sl: 638 },
+    zones: { demand: [650, 670], supply: [710, 735] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 630 + i * 2.5 + Math.sin(i * 0.7) * 7;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+  {
+    ticker: "HRUM",
+    name: "PT Harum Energy Tbk",
+    price: 1320,
+    changePct: 2.0,
+    trendLabel: "AKUMULASI (66)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 1270-1300",
+    bosText: "CHoCH Bullish @ 1310",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1385, tp1: 1350, buy: 1300, sl: 1250 },
+    zones: { demand: [1270, 1300], supply: [1360, 1390] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1245 + i * 3.5 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "BUMI",
+    name: "PT Bumi Resources Tbk",
+    price: 128,
+    changePct: 5.8,
+    trendLabel: "UPTREND (77)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 88,
+    rr: "1.75x",
+    demandText: "Demand 118-124",
+    bosText: "BOS Bullish @ 126",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 140, tp1: 134, buy: 124, sl: 115 },
+    zones: { demand: [118, 124], supply: [135, 142] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 110 + i * 0.8 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "ITMG",
+    name: "PT Indo Tambangraya Megah Tbk",
+    price: 25400,
+    changePct: 2.1,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.45x",
+    demandText: "Demand 24700-25150",
+    bosText: "BOS Bullish @ 25300",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 26300, tp1: 25850, buy: 25150, sl: 24400 },
+    zones: { demand: [24700, 25150], supply: [25950, 26400] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 24400 + i * 45 + Math.sin(i * 0.7) * 95;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 65 : -40));
+      return { o, h: Math.max(o, c) + 80, l: Math.min(o, c) - 80, c };
+    })
+  },
+  {
+    ticker: "AKRA",
+    name: "PT AKR Corporindo Tbk",
+    price: 1425,
+    changePct: 2.5,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 1375-1405",
+    bosText: "BOS Bullish @ 1415",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1495, tp1: 1460, buy: 1405, sl: 1355 },
+    zones: { demand: [1375, 1405], supply: [1470, 1505] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1345 + i * 3.8 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -4));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "TOBA",
+    name: "PT TBS Energi Utama Tbk",
+    price: 468,
+    changePct: 4.9,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.60x",
+    demandText: "Demand 440-456",
+    bosText: "CHoCH Bullish @ 462",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 502, tp1: 485, buy: 456, sl: 432 },
+    zones: { demand: [440, 456], supply: [488, 506] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 420 + i * 2.2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "ELSA",
+    name: "PT Elnusa Tbk",
+    price: 452,
+    changePct: 3.7,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.60x",
+    demandText: "Demand 428-442",
+    bosText: "BOS Bullish @ 448",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 484, tp1: 468, buy: 442, sl: 420 },
+    zones: { demand: [428, 442], supply: [470, 486] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 408 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "COAL",
+    name: "PT Black Diamond Resources Tbk",
+    price: 68,
+    changePct: 5.9,
+    trendLabel: "BSJP MOMENTUM (71)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 62-66",
+    bosText: "BOS Bullish @ 67",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 75, tp1: 71, buy: 66, sl: 60 },
+    zones: { demand: [62, 66], supply: [72, 76] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 58 + i * 0.45 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "INDY",
+    name: "PT Indika Energy Tbk",
+    price: 1580,
+    changePct: 3.4,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1515-1555",
+    bosText: "BOS Bullish @ 1570",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1670, tp1: 1625, buy: 1555, sl: 1490 },
+    zones: { demand: [1515, 1555], supply: [1635, 1680] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1475 + i * 4.8 + Math.sin(i * 0.7) * 12;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 8 : -5));
+      return { o, h: Math.max(o, c) + 10, l: Math.min(o, c) - 10, c };
+    })
+  },
+  {
+    ticker: "BSSR",
+    name: "PT Baramulti Suksessarana Tbk",
+    price: 4320,
+    changePct: 2.1,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.40x",
+    demandText: "Demand 4190-4270",
+    bosText: "CHoCH Bullish @ 4300",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 4490, tp1: 4405, buy: 4270, sl: 4140 },
+    zones: { demand: [4190, 4270], supply: [4420, 4500] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 4140 + i * 8.5 + Math.sin(i * 0.7) * 20;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 12 : -8));
+      return { o, h: Math.max(o, c) + 15, l: Math.min(o, c) - 15, c };
+    })
+  },
+  {
+    ticker: "ABMM",
+    name: "PT ABM Investama Tbk",
+    price: 3840,
+    changePct: 2.7,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.45x",
+    demandText: "Demand 3710-3790",
+    bosText: "CHoCH Bullish @ 3820",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 4000, tp1: 3920, buy: 3790, sl: 3660 },
+    zones: { demand: [3710, 3790], supply: [3935, 4015] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 3660 + i * 8.2 + Math.sin(i * 0.7) * 18;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 11 : -7));
+      return { o, h: Math.max(o, c) + 14, l: Math.min(o, c) - 14, c };
+    })
+  },
+  {
+    ticker: "BOSS",
+    name: "PT Borneo Olah Sarana Sukses Tbk",
+    price: 64,
+    changePct: 6.7,
+    trendLabel: "BSJP MOMENTUM (70)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 83,
+    rr: "1.55x",
+    demandText: "Demand 58-62",
+    bosText: "BOS Bullish @ 63",
+    chartTag: "BSJP MOMENTUM · SCALPING",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 71, tp1: 67, buy: 62, sl: 57 },
+    zones: { demand: [58, 62], supply: [68, 72] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 54 + i * 0.45 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "MYOH",
+    name: "PT Samindo Resources Tbk",
+    price: 1540,
+    changePct: 3.0,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.45x",
+    demandText: "Demand 1480-1515",
+    bosText: "BOS Bullish @ 1530",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1620, tp1: 1580, buy: 1515, sl: 1460 },
+    zones: { demand: [1480, 1515], supply: [1590, 1630] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1445 + i * 4.3 + Math.sin(i * 0.7) * 11;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -5));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "KKGI",
+    name: "PT Resource Alam Indonesia Tbk",
+    price: 412,
+    changePct: 3.5,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.40x",
+    demandText: "Demand 390-404",
+    bosText: "CHoCH Bullish @ 408",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 438, tp1: 425, buy: 404, sl: 382 },
+    zones: { demand: [390, 404], supply: [428, 440] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 378 + i * 1.5 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "MBSS",
+    name: "PT Mitrabahtera Segara Sejati Tbk",
+    price: 1285,
+    changePct: 4.9,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 1215-1255",
+    bosText: "CHoCH Bullish @ 1275",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1365, tp1: 1325, buy: 1255, sl: 1195 },
+    zones: { demand: [1215, 1255], supply: [1335, 1375] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1185 + i * 4.5 + Math.sin(i * 0.7) * 11;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -5));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "SGER",
+    name: "PT Sumber Global Energy Tbk",
+    price: 398,
+    changePct: 5.8,
+    trendLabel: "BSJP MOMENTUM (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.65x",
+    demandText: "Demand 372-388",
+    bosText: "BOS Bullish @ 394",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 430, tp1: 414, buy: 388, sl: 364 },
+    zones: { demand: [372, 388], supply: [416, 434] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 356 + i * 1.9 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "TCPI",
+    name: "PT Transcoal Pacific Tbk",
+    price: 6450,
+    changePct: 2.8,
+    trendLabel: "KONSOLIDASI (65)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 6220-6360",
+    bosText: "CHoCH Bullish @ 6400",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 6720, tp1: 6585, buy: 6360, sl: 6150 },
+    zones: { demand: [6220, 6360], supply: [6600, 6750] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 6160 + i * 13 + Math.sin(i * 0.7) * 30;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 18 : -12));
+      return { o, h: Math.max(o, c) + 24, l: Math.min(o, c) - 24, c };
+    })
+  },
+  {
+    ticker: "NASA",
+    name: "PT Andalan Perkasa Abadi Tbk",
+    price: 68,
+    changePct: 6.3,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 82,
+    rr: "1.50x",
+    demandText: "Demand 62-66",
+    bosText: "BOS Bullish @ 67",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 75, tp1: 71, buy: 66, sl: 60 },
+    zones: { demand: [62, 66], supply: [72, 76] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 58 + i * 0.45 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "SEMA",
+    name: "PT Semacom Integrated Tbk",
+    price: 182,
+    changePct: 4.6,
+    trendLabel: "CHoCH + DEMAND (66)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.45x",
+    demandText: "Demand 170-178",
+    bosText: "CHoCH Bullish @ 180",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 196, tp1: 189, buy: 178, sl: 166 },
+    zones: { demand: [170, 178], supply: [190, 198] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 164 + i * 0.8 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "WOWS",
+    name: "PT Ginting Jaya Energi Tbk",
+    price: 88,
+    changePct: 6.0,
+    trendLabel: "BSJP MOMENTUM (70)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 81-85",
+    bosText: "BOS Bullish @ 87",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 97, tp1: 92, buy: 85, sl: 79 },
+    zones: { demand: [81, 85], supply: [93, 98] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 76 + i * 0.55 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "SMMT",
+    name: "PT Golden Eagle Energy Tbk",
+    price: 895,
+    changePct: 2.9,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.45x",
+    demandText: "Demand 855-880",
+    bosText: "BOS Bullish @ 890",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 945, tp1: 920, buy: 880, sl: 840 },
+    zones: { demand: [855, 880], supply: [925, 950] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 835 + i * 2.7 + Math.sin(i * 0.7) * 7;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+    {
+    ticker: "AMMN",
+    name: "PT Amman Mineral Internasional Tbk",
+    price: 8950,
+    changePct: 3.5,
+    trendLabel: "UPTREND (76)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.65x",
+    demandText: "Demand 8650-8850",
+    bosText: "BOS Bullish @ 8900",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 9400, tp1: 9175, buy: 8850, sl: 8550 },
+    zones: { demand: [8650, 8850], supply: [9225, 9450] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 8500 + i * 20 + Math.sin(i * 0.7) * 45;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 30 : -18));
+      return { o, h: Math.max(o, c) + 38, l: Math.min(o, c) - 38, c };
+    })
+  },
+  {
+    ticker: "ANTM",
+    name: "PT Aneka Tambang Tbk",
+    price: 1520,
+    changePct: 3.7,
+    trendLabel: "UPTREND (77)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 88,
+    rr: "1.70x",
+    demandText: "Demand 1460-1500",
+    bosText: "CHoCH Bullish @ 1510",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1610, tp1: 1565, buy: 1500, sl: 1435 },
+    zones: { demand: [1460, 1500], supply: [1575, 1620] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1420 + i * 4.5 + Math.sin(i * 0.7) * 11;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -5));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "MDKA",
+    name: "PT Merdeka Copper Gold Tbk",
+    price: 2380,
+    changePct: 3.2,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.60x",
+    demandText: "Demand 2290-2350",
+    bosText: "BOS Bullish @ 2365",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2510, tp1: 2445, buy: 2350, sl: 2260 },
+    zones: { demand: [2290, 2350], supply: [2460, 2520] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2245 + i * 6 + Math.sin(i * 0.7) * 15;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 10 : -6));
+      return { o, h: Math.max(o, c) + 12, l: Math.min(o, c) - 12, c };
+    })
+  },
+  {
+    ticker: "INCO",
+    name: "PT Vale Indonesia Tbk",
+    price: 3890,
+    changePct: 2.5,
+    trendLabel: "AKUMULASI (70)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 3760-3840",
+    bosText: "CHoCH Bullish @ 3870",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 4060, tp1: 3975, buy: 3840, sl: 3710 },
+    zones: { demand: [3760, 3840], supply: [3990, 4080] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 3710 + i * 8.5 + Math.sin(i * 0.7) * 20;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 12 : -8));
+      return { o, h: Math.max(o, c) + 15, l: Math.min(o, c) - 15, c };
+    })
+  },
+  {
+    ticker: "INKP",
+    name: "PT Indah Kiat Pulp & Paper Tbk",
+    price: 7425,
+    changePct: 2.2,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.45x",
+    demandText: "Demand 7200-7340",
+    bosText: "BOS Bullish @ 7400",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 7725, tp1: 7575, buy: 7340, sl: 7120 },
+    zones: { demand: [7200, 7340], supply: [7600, 7750] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 7140 + i * 13 + Math.sin(i * 0.7) * 30;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 18 : -12));
+      return { o, h: Math.max(o, c) + 24, l: Math.min(o, c) - 24, c };
+    })
+  },
+  {
+    ticker: "MBMA",
+    name: "PT Merdeka Battery Materials Tbk",
+    price: 535,
+    changePct: 3.1,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 505-525",
+    bosText: "CHoCH Bullish @ 530",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 570, tp1: 552, buy: 525, sl: 495 },
+    zones: { demand: [505, 525], supply: [555, 575] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 490 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "NCKL",
+    name: "PT Trimegah Bangun Persada Tbk",
+    price: 915,
+    changePct: 1.7,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.35x",
+    demandText: "Demand 880-905",
+    bosText: "CHoCH Bullish @ 910",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 955, tp1: 935, buy: 905, sl: 870 },
+    zones: { demand: [880, 905], supply: [940, 960] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 875 + i * 1.8 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "TINS",
+    name: "PT Timah Tbk",
+    price: 1085,
+    changePct: 5.3,
+    trendLabel: "UPTREND (78)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 89,
+    rr: "1.75x",
+    demandText: "Demand 1020-1060",
+    bosText: "BOS Bullish @ 1075",
+    chartTag: "BSJP MOMENTUM · UPTREND",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1165, tp1: 1125, buy: 1060, sl: 1005 },
+    zones: { demand: [1020, 1060], supply: [1135, 1175] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 995 + i * 4.2 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "DKFT",
+    name: "PT Central Omega Resources Tbk",
+    price: 184,
+    changePct: 7.6,
+    trendLabel: "UPTREND (79)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 90,
+    rr: "1.85x",
+    demandText: "Demand 168-178",
+    bosText: "BOS Bullish @ 182",
+    chartTag: "BREAKOUT · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 204, tp1: 194, buy: 178, sl: 164 },
+    zones: { demand: [168, 178], supply: [196, 206] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 156 + i * 1.3 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "ZINC",
+    name: "PT Kapuas Prima Coal Tbk",
+    price: 54,
+    changePct: 4.0,
+    trendLabel: "KONSOLIDASI (61)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 78,
+    rr: "1.30x",
+    demandText: "Demand 50-52",
+    bosText: "CHoCH Bullish @ 53",
+    chartTag: "SCALPING VOL · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 59, tp1: 56, buy: 52, sl: 49 },
+    zones: { demand: [50, 52], supply: [57, 60] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 48 + i * 0.25 + Math.sin(i * 0.7) * 1.5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 1 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "IPOL",
+    name: "PT Indopoly Swakarsa Industry Tbk",
+    price: 142,
+    changePct: 5.2,
+    trendLabel: "UPTREND (67)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 81,
+    rr: "1.45x",
+    demandText: "Demand 132-138",
+    bosText: "BOS Bullish @ 140",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 154, tp1: 148, buy: 138, sl: 129 },
+    zones: { demand: [132, 138], supply: [149, 156] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 124 + i * 0.8 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "BRPT",
+    name: "PT Barito Pacific Tbk",
+    price: 1040,
+    changePct: 2.4,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 995-1025",
+    bosText: "CHoCH Bullish @ 1035",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1095, tp1: 1068, buy: 1025, sl: 980 },
+    zones: { demand: [995, 1025], supply: [1075, 1105] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 975 + i * 3 + Math.sin(i * 0.7) * 8;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "SMGR",
+    name: "PT Semen Indonesia (Persero) Tbk",
+    price: 3580,
+    changePct: 2.0,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 3460-3530",
+    bosText: "CHoCH Bullish @ 3560",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 3740, tp1: 3660, buy: 3530, sl: 3420 },
+    zones: { demand: [3460, 3530], supply: [3680, 3760] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 3420 + i * 7 + Math.sin(i * 0.7) * 18;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 11 : -7));
+      return { o, h: Math.max(o, c) + 14, l: Math.min(o, c) - 14, c };
+    })
+  },
+  {
+    ticker: "INTP",
+    name: "PT Indocement Tunggal Prakarsa Tbk",
+    price: 6850,
+    changePct: 1.7,
+    trendLabel: "KONSOLIDASI (65)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 80,
+    rr: "1.35x",
+    demandText: "Demand 6650-6780",
+    bosText: "CHoCH Bullish @ 6820",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 7120, tp1: 6985, buy: 6780, sl: 6580 },
+    zones: { demand: [6650, 6780], supply: [7010, 7150] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 6600 + i * 11 + Math.sin(i * 0.7) * 26;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 15 : -10));
+      return { o, h: Math.max(o, c) + 20, l: Math.min(o, c) - 20, c };
+    })
+  },
+  {
+    ticker: "TKIM",
+    name: "PT Pabrik Kertas Tjiwi Kimia Tbk",
+    price: 6975,
+    changePct: 2.8,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 6720-6880",
+    bosText: "BOS Bullish @ 6950",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 7280, tp1: 7125, buy: 6880, sl: 6650 },
+    zones: { demand: [6720, 6880], supply: [7150, 7300] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 6650 + i * 14 + Math.sin(i * 0.7) * 32;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 20 : -13));
+      return { o, h: Math.max(o, c) + 25, l: Math.min(o, c) - 25, c };
+    })
+  },
+  {
+    ticker: "PSAB",
+    name: "PT J Resources Asia Pasifik Tbk",
+    price: 268,
+    changePct: 6.4,
+    trendLabel: "BSJP MOMENTUM (78)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 89,
+    rr: "1.80x",
+    demandText: "Demand 248-260",
+    bosText: "BOS Bullish @ 265",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 292, tp1: 280, buy: 260, sl: 244 },
+    zones: { demand: [248, 260], supply: [282, 294] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 232 + i * 1.6 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "NICL",
+    name: "PT PAM Mineral Tbk",
+    price: 284,
+    changePct: 5.2,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.65x",
+    demandText: "Demand 264-276",
+    bosText: "BOS Bullish @ 282",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 308, tp1: 296, buy: 276, sl: 258 },
+    zones: { demand: [264, 276], supply: [298, 310] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 248 + i * 1.6 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "ESSA",
+    name: "PT ESSA Industries Indonesia Tbk",
+    price: 835,
+    changePct: 3.8,
+    trendLabel: "UPTREND (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.65x",
+    demandText: "Demand 790-818",
+    bosText: "BOS Bullish @ 830",
+    chartTag: "BSJP MOMENTUM · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 885, tp1: 860, buy: 818, sl: 780 },
+    zones: { demand: [790, 818], supply: [865, 890] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 775 + i * 2.8 + Math.sin(i * 0.7) * 7;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+  {
+    ticker: "AVIA",
+    name: "PT Avia Avian Tbk",
+    price: 492,
+    changePct: 2.3,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.40x",
+    demandText: "Demand 470-484",
+    bosText: "CHoCH Bullish @ 490",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 520, tp1: 506, buy: 484, sl: 462 },
+    zones: { demand: [470, 484], supply: [510, 524] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 460 + i * 1.5 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "SMBR",
+    name: "PT Semen Baturaja Tbk",
+    price: 246,
+    changePct: 4.1,
+    trendLabel: "KONSOLIDASI (65)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 230-240",
+    bosText: "CHoCH Bullish @ 244",
+    chartTag: "SCALPING VOL · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 264, tp1: 255, buy: 240, sl: 226 },
+    zones: { demand: [230, 240], supply: [256, 266] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 222 + i * 1 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -2));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "ADMG",
+    name: "PT Polychem Indonesia Tbk",
+    price: 122,
+    changePct: 5.2,
+    trendLabel: "BSJP MOMENTUM (69)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 82,
+    rr: "1.50x",
+    demandText: "Demand 112-118",
+    bosText: "BOS Bullish @ 120",
+    chartTag: "BSJP MOMENTUM · SCALPING",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 134, tp1: 128, buy: 118, sl: 110 },
+    zones: { demand: [112, 118], supply: [129, 136] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 106 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "FPNI",
+    name: "PT Lotte Chemical Titan Tbk",
+    price: 356,
+    changePct: 4.4,
+    trendLabel: "UPTREND (70)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 334-348",
+    bosText: "CHoCH Bullish @ 352",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 380, tp1: 368, buy: 348, sl: 328 },
+    zones: { demand: [334, 348], supply: [370, 382] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 324 + i * 1.4 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "TPIA",
+    name: "PT Chandra Asri Pacific Tbk",
+    price: 7950,
+    changePct: 2.9,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 86,
+    rr: "1.60x",
+    demandText: "Demand 7650-7820",
+    bosText: "BOS Bullish @ 7900",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 8300, tp1: 8125, buy: 7820, sl: 7550 },
+    zones: { demand: [7650, 7820], supply: [8150, 8350] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 7550 + i * 18 + Math.sin(i * 0.7) * 40;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 25 : -16));
+      return { o, h: Math.max(o, c) + 32, l: Math.min(o, c) - 32, c };
+    })
+  },
+  {
+    ticker: "BRMS",
+    name: "PT Bumi Resources Minerals Tbk",
+    price: 398,
+    changePct: 5.3,
+    trendLabel: "BSJP MOMENTUM (78)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 89,
+    rr: "1.80x",
+    demandText: "Demand 372-388",
+    bosText: "BOS Bullish @ 394",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 432, tp1: 415, buy: 388, sl: 365 },
+    zones: { demand: [372, 388], supply: [418, 436] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 354 + i * 2 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "CTBN",
+    name: "PT Citra Tubindo Tbk",
+    price: 1890,
+    changePct: 2.4,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.40x",
+    demandText: "Demand 1820-1865",
+    bosText: "CHoCH Bullish @ 1880",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1975, tp1: 1930, buy: 1865, sl: 1800 },
+    zones: { demand: [1820, 1865], supply: [1940, 1985] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1800 + i * 4 + Math.sin(i * 0.7) * 11;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -4));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "AGII",
+    name: "PT Samator Indo Gas Tbk",
+    price: 1640,
+    changePct: 2.8,
+    trendLabel: "UPTREND (70)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.45x",
+    demandText: "Demand 1580-1615",
+    bosText: "BOS Bullish @ 1630",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1720, tp1: 1680, buy: 1615, sl: 1555 },
+    zones: { demand: [1580, 1615], supply: [1690, 1730] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1550 + i * 4 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "SRSN",
+    name: "PT Indo Acidatama Tbk",
+    price: 112,
+    changePct: 6.7,
+    trendLabel: "BSJP MOMENTUM (72)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 102-108",
+    bosText: "BOS Bullish @ 110",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 124, tp1: 118, buy: 108, sl: 100 },
+    zones: { demand: [102, 108], supply: [119, 125] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 96 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "CLPI",
+    name: "PT Colorpak Indonesia Tbk",
+    price: 845,
+    changePct: 3.1,
+    trendLabel: "AKUMULASI (66)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 80,
+    rr: "1.35x",
+    demandText: "Demand 805-830",
+    bosText: "CHoCH Bullish @ 840",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 890, tp1: 868, buy: 830, sl: 795 },
+    zones: { demand: [805, 830], supply: [872, 895] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 795 + i * 2.2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "PPRI",
+    name: "PT Paperocks Indonesia Tbk",
+    price: 164,
+    changePct: 5.1,
+    trendLabel: "UPTREND (68)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.45x",
+    demandText: "Demand 152-160",
+    bosText: "CHoCH Bullish @ 162",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 178, tp1: 171, buy: 160, sl: 150 },
+    zones: { demand: [152, 160], supply: [172, 180] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 144 + i * 0.9 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "IFSH",
+    name: "PT Ifishdeco Tbk",
+    price: 785,
+    changePct: 3.3,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 745-770",
+    bosText: "CHoCH Bullish @ 780",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 830, tp1: 808, buy: 770, sl: 735 },
+    zones: { demand: [745, 770], supply: [812, 835] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 735 + i * 2.2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "MOLI",
+    name: "PT Madusari Murni Indah Tbk",
+    price: 264,
+    changePct: 4.8,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 246-258",
+    bosText: "CHoCH Bullish @ 262",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 284, tp1: 274, buy: 258, sl: 242 },
+    zones: { demand: [246, 258], supply: [276, 286] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 236 + i * 1.2 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "FASW",
+    name: "PT Fajar Surya Wisesa Tbk",
+    price: 6450,
+    changePct: 3.2,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 6200-6350",
+    bosText: "CHoCH Bullish @ 6400",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 6750, tp1: 6600, buy: 6350, sl: 6100 },
+    zones: { demand: [6200, 6350], supply: [6620, 6780] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 6120 + i * 14 + Math.sin(i * 0.7) * 32;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 18 : -12));
+      return { o, h: Math.max(o, c) + 25, l: Math.min(o, c) - 25, c };
+    })
+  },
+  {
+    ticker: "GEMS",
+    name: "PT Golden Energy Mines Tbk",
+    price: 11450,
+    changePct: 1.8,
+    trendLabel: "AKUMULASI (66)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 11100-11320",
+    bosText: "CHoCH Bullish @ 11400",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 11850, tp1: 11650, buy: 11320, sl: 10980 },
+    zones: { demand: [11100, 11320], supply: [11700, 11900] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 11000 + i * 20 + Math.sin(i * 0.7) * 40;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 25 : -18));
+      return { o, h: Math.max(o, c) + 32, l: Math.min(o, c) - 32, c };
+    })
+      },
+    {
+    ticker: "ISAT",
+    name: "PT Indosat Tbk",
+    price: 2540,
+    changePct: 2.8,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 86,
+    rr: "1.60x",
+    demandText: "Demand 2450-2500",
+    bosText: "CHoCH Bullish @ 2525",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2660, tp1: 2600, buy: 2500, sl: 2410 },
+    zones: { demand: [2450, 2500], supply: [2620, 2680] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2410 + i * 6 + Math.sin(i * 0.7) * 15;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 9 : -6));
+      return { o, h: Math.max(o, c) + 12, l: Math.min(o, c) - 12, c };
+    })
+  },
+  {
+    ticker: "EXCL",
+    name: "PT XL Axiata Tbk",
+    price: 2290,
+    changePct: 2.2,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 2210-2260",
+    bosText: "CHoCH Bullish @ 2275",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2390, tp1: 2340, buy: 2260, sl: 2180 },
+    zones: { demand: [2210, 2260], supply: [2355, 2405] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2185 + i * 5 + Math.sin(i * 0.7) * 14;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 8 : -5));
+      return { o, h: Math.max(o, c) + 11, l: Math.min(o, c) - 11, c };
+    })
+  },
+  {
+    ticker: "TOWR",
+    name: "PT Sarana Menara Nusantara Tbk",
+    price: 785,
+    changePct: 2.6,
+    trendLabel: "AKUMULASI (69)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 750-770",
+    bosText: "CHoCH Bullish @ 780",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 825, tp1: 805, buy: 770, sl: 740 },
+    zones: { demand: [750, 770], supply: [810, 830] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 740 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "TBIG",
+    name: "PT Tower Bersama Infrastructure Tbk",
+    price: 1980,
+    changePct: 2.1,
+    trendLabel: "KONSOLIDASI (66)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 1910-1950",
+    bosText: "CHoCH Bullish @ 1970",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2060, tp1: 2020, buy: 1950, sl: 1890 },
+    zones: { demand: [1910, 1950], supply: [2035, 2075] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1900 + i * 3.8 + Math.sin(i * 0.7) * 11;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "JSMR",
+    name: "PT Jasa Marga (Persero) Tbk",
+    price: 4860,
+    changePct: 1.9,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 4720-4810",
+    bosText: "BOS Bullish @ 4840",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 5040, tp1: 4950, buy: 4810, sl: 4670 },
+    zones: { demand: [4720, 4810], supply: [4970, 5060] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 4680 + i * 8.5 + Math.sin(i * 0.7) * 22;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 12 : -8));
+      return { o, h: Math.max(o, c) + 16, l: Math.min(o, c) - 16, c };
+    })
+  },
+  {
+    ticker: "PGAS",
+    name: "PT Perusahaan Gas Negara Tbk",
+    price: 1565,
+    changePct: 3.3,
+    trendLabel: "UPTREND (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.65x",
+    demandText: "Demand 1500-1540",
+    bosText: "BOS Bullish @ 1555",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1650, tp1: 1608, buy: 1540, sl: 1480 },
+    zones: { demand: [1500, 1540], supply: [1620, 1660] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1465 + i * 4.5 + Math.sin(i * 0.7) * 12;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -5));
+      return { o, h: Math.max(o, c) + 10, l: Math.min(o, c) - 10, c };
+    })
+  },
+  {
+    ticker: "PGEO",
+    name: "PT Pertamina Geothermal Energy Tbk",
+    price: 1140,
+    changePct: 2.7,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1090-1120",
+    bosText: "BOS Bullish @ 1130",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1205, tp1: 1172, buy: 1120, sl: 1070 },
+    zones: { demand: [1090, 1120], supply: [1180, 1215] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1065 + i * 3.5 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "MTEL",
+    name: "PT Dayamitra Telekomunikasi Tbk",
+    price: 655,
+    changePct: 2.3,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 625-642",
+    bosText: "CHoCH Bullish @ 650",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 690, tp1: 672, buy: 642, sl: 615 },
+    zones: { demand: [625, 642], supply: [676, 695] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 615 + i * 1.8 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "HMSP",
+    name: "PT Hanjaya Mandala Sampoerna Tbk",
+    price: 735,
+    changePct: 1.4,
+    trendLabel: "KONSOLIDASI (64)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 80,
+    rr: "1.35x",
+    demandText: "Demand 710-725",
+    bosText: "CHoCH Bullish @ 730",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 765, tp1: 750, buy: 725, sl: 700 },
+    zones: { demand: [710, 725], supply: [754, 770] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 705 + i * 1.4 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "BUMI",
+    name: "PT Bumi Resources Tbk (Infra Log)",
+    price: 128,
+    changePct: 5.8,
+    trendLabel: "UPTREND (77)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 88,
+    rr: "1.75x",
+    demandText: "Demand 118-124",
+    bosText: "BOS Bullish @ 126",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 140, tp1: 134, buy: 124, sl: 115 },
+    zones: { demand: [118, 124], supply: [135, 142] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 110 + i * 0.8 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "KBLI",
+    name: "PT KMI Wire and Cable Tbk",
+    price: 268,
+    changePct: 4.7,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 250-260",
+    bosText: "CHoCH Bullish @ 265",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 288, tp1: 278, buy: 260, sl: 244 },
+    zones: { demand: [250, 260], supply: [280, 290] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 242 + i * 1.2 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "SMDR",
+    name: "PT Samudera Indonesia Tbk",
+    price: 342,
+    changePct: 3.6,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 322-334",
+    bosText: "BOS Bullish @ 338",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 366, tp1: 354, buy: 334, sl: 316 },
+    zones: { demand: [322, 334], supply: [356, 368] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 310 + i * 1.5 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "TMAS",
+    name: "PT Temas Tbk",
+    price: 168,
+    changePct: 5.0,
+    trendLabel: "BSJP MOMENTUM (72)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 85,
+    rr: "1.60x",
+    demandText: "Demand 156-163",
+    bosText: "BOS Bullish @ 166",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 182, tp1: 175, buy: 163, sl: 152 },
+    zones: { demand: [156, 163], supply: [176, 184] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 148 + i * 0.9 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "ASSA",
+    name: "PT Adi Sarana Armada Tbk",
+    price: 785,
+    changePct: 3.3,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 745-770",
+    bosText: "CHoCH Bullish @ 780",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 830, tp1: 808, buy: 770, sl: 735 },
+    zones: { demand: [745, 770], supply: [812, 835] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 730 + i * 2.5 + Math.sin(i * 0.7) * 7;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+  {
+    ticker: "BIRD",
+    name: "PT Blue Bird Tbk",
+    price: 1890,
+    changePct: 2.7,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 86,
+    rr: "1.60x",
+    demandText: "Demand 1820-1865",
+    bosText: "BOS Bullish @ 1880",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1980, tp1: 1935, buy: 1865, sl: 1800 },
+    zones: { demand: [1820, 1865], supply: [1945, 1990] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1790 + i * 4.5 + Math.sin(i * 0.7) * 12;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -5));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "NELY",
+    name: "PT Pelayaran Nelly Dwi Putri Tbk",
+    price: 412,
+    changePct: 4.6,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 388-402",
+    bosText: "CHoCH Bullish @ 408",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 438, tp1: 425, buy: 402, sl: 380 },
+    zones: { demand: [388, 402], supply: [428, 440] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 376 + i * 1.6 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "SOCI",
+    name: "PT Soechi Lines Tbk",
+    price: 192,
+    changePct: 5.5,
+    trendLabel: "BSJP MOMENTUM (73)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 85,
+    rr: "1.60x",
+    demandText: "Demand 178-186",
+    bosText: "BOS Bullish @ 190",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 208, tp1: 200, buy: 186, sl: 174 },
+    zones: { demand: [178, 186], supply: [202, 210] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 170 + i * 1 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "BALI",
+    name: "PT Bali Towerindo Sentra Tbk",
+    price: 745,
+    changePct: 2.8,
+    trendLabel: "KONSOLIDASI (65)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 80,
+    rr: "1.40x",
+    demandText: "Demand 710-730",
+    bosText: "CHoCH Bullish @ 740",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 780, tp1: 762, buy: 730, sl: 700 },
+    zones: { demand: [710, 730], supply: [766, 784] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 698 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "PTPP",
+    name: "PT PP (Persero) Tbk",
+    price: 428,
+    changePct: 4.4,
+    trendLabel: "UPTREND (70)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 402-418",
+    bosText: "CHoCH Bullish @ 424",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 456, tp1: 442, buy: 418, sl: 396 },
+    zones: { demand: [402, 418], supply: [445, 460] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 392 + i * 1.6 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "WIKA",
+    name: "PT Wijaya Karya (Persero) Tbk",
+    price: 312,
+    changePct: 5.4,
+    trendLabel: "BSJP MOMENTUM (71)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 290-302",
+    bosText: "BOS Bullish @ 308",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 336, tp1: 324, buy: 302, sl: 284 },
+    zones: { demand: [290, 302], supply: [326, 338] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 280 + i * 1.4 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "ADHI",
+    name: "PT Adhi Karya (Persero) Tbk",
+    price: 274,
+    changePct: 4.6,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 256-266",
+    bosText: "CHoCH Bullish @ 270",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 294, tp1: 284, buy: 266, sl: 250 },
+    zones: { demand: [256, 266], supply: [286, 296] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 246 + i * 1.2 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "TOTL",
+    name: "PT Total Bangun Persada Tbk",
+    price: 685,
+    changePct: 3.0,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 650-670",
+    bosText: "BOS Bullish @ 680",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 725, tp1: 705, buy: 670, sl: 640 },
+    zones: { demand: [650, 670], supply: [710, 730] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 635 + i * 2.2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "NRCA",
+    name: "PT Nusa Raya Cipta Tbk",
+    price: 418,
+    changePct: 3.5,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 394-408",
+    bosText: "CHoCH Bullish @ 414",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 444, tp1: 431, buy: 408, sl: 386 },
+    zones: { demand: [394, 408], supply: [434, 448] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 384 + i * 1.5 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "ACST",
+    name: "PT Acset Indonusa Tbk",
+    price: 124,
+    changePct: 5.1,
+    trendLabel: "KONSOLIDASI (64)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 80,
+    rr: "1.45x",
+    demandText: "Demand 114-120",
+    bosText: "CHoCH Bullish @ 122",
+    chartTag: "SCALPING VOL · KONSOLIDASI",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 136, tp1: 130, buy: 120, sl: 112 },
+    zones: { demand: [114, 120], supply: [131, 138] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 110 + i * 0.6 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "WEGE",
+    name: "PT Wijaya Karya Bangunan Gedung Tbk",
+    price: 84,
+    changePct: 5.0,
+    trendLabel: "KONSOLIDASI (63)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 79,
+    rr: "1.40x",
+    demandText: "Demand 78-82",
+    bosText: "CHoCH Bullish @ 83",
+    chartTag: "SCALPING VOL · KONSOLIDASI",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 92, tp1: 88, buy: 82, sl: 76 },
+    zones: { demand: [78, 82], supply: [89, 93] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 75 + i * 0.4 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "META",
+    name: "PT Nusantara Infrastructure Tbk",
+    price: 186,
+    changePct: 3.9,
+    trendLabel: "AKUMULASI (66)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 174-182",
+    bosText: "CHoCH Bullish @ 184",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 200, tp1: 193, buy: 182, sl: 170 },
+    zones: { demand: [174, 182], supply: [195, 202] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 170 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "CMNP",
+    name: "PT Citra Marga Nusaphala Persada Tbk",
+    price: 1780,
+    changePct: 2.0,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 1720-1760",
+    bosText: "CHoCH Bullish @ 1770",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1850, tp1: 1815, buy: 1760, sl: 1700 },
+    zones: { demand: [1720, 1760], supply: [1825, 1865] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1710 + i * 3 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "KOKA",
+    name: "PT Koka Indonesia Tbk",
+    price: 118,
+    changePct: 6.3,
+    trendLabel: "BSJP MOMENTUM (71)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 108-114",
+    bosText: "BOS Bullish @ 116",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 130, tp1: 124, buy: 114, sl: 106 },
+    zones: { demand: [108, 114], supply: [125, 132] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 102 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+    {
+    ticker: "ICBP",
+    name: "PT Indofood CBP Sukses Makmur Tbk",
+    price: 11450,
+    changePct: 2.0,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 11100-11320",
+    bosText: "BOS Bullish @ 11400",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 11850, tp1: 11650, buy: 11320, sl: 10980 },
+    zones: { demand: [11100, 11320], supply: [11700, 11900] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 11050 + i * 18 + Math.sin(i * 0.7) * 35;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 22 : -15));
+      return { o, h: Math.max(o, c) + 28, l: Math.min(o, c) - 28, c };
+    })
+  },
+  {
+    ticker: "INDF",
+    name: "PT Indofood Sukses Makmur Tbk",
+    price: 7250,
+    changePct: 2.5,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 7000-7150",
+    bosText: "CHoCH Bullish @ 7200",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 7550, tp1: 7400, buy: 7150, sl: 6900 },
+    zones: { demand: [7000, 7150], supply: [7440, 7600] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 6950 + i * 13 + Math.sin(i * 0.7) * 28;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 18 : -12));
+      return { o, h: Math.max(o, c) + 22, l: Math.min(o, c) - 22, c };
+    })
+  },
+  {
+    ticker: "UNVR",
+    name: "PT Unilever Indonesia Tbk",
+    price: 1920,
+    changePct: 1.6,
+    trendLabel: "KONSOLIDASI (64)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 80,
+    rr: "1.35x",
+    demandText: "Demand 1850-1895",
+    bosText: "CHoCH Bullish @ 1910",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2000, tp1: 1960, buy: 1895, sl: 1830 },
+    zones: { demand: [1850, 1895], supply: [1975, 2015] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1850 + i * 3.2 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "MYOR",
+    name: "PT Mayora Indah Tbk",
+    price: 2680,
+    changePct: 2.3,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 2580-2640",
+    bosText: "BOS Bullish @ 2665",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2800, tp1: 2740, buy: 2640, sl: 2550 },
+    zones: { demand: [2580, 2640], supply: [2755, 2815] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2560 + i * 5.5 + Math.sin(i * 0.7) * 14;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 8 : -5));
+      return { o, h: Math.max(o, c) + 11, l: Math.min(o, c) - 11, c };
+    })
+  },
+  {
+    ticker: "AMRT",
+    name: "PT Sumber Alfaria Trijaya Tbk",
+    price: 2980,
+    changePct: 2.8,
+    trendLabel: "UPTREND (75)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 86,
+    rr: "1.60x",
+    demandText: "Demand 2880-2940",
+    bosText: "BOS Bullish @ 2965",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 3120, tp1: 3050, buy: 2940, sl: 2840 },
+    zones: { demand: [2880, 2940], supply: [3070, 3140] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2840 + i * 6.5 + Math.sin(i * 0.7) * 16;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 10 : -6));
+      return { o, h: Math.max(o, c) + 13, l: Math.min(o, c) - 13, c };
+    })
+  },
+  {
+    ticker: "CPIN",
+    name: "PT Charoen Pokphand Indonesia Tbk",
+    price: 4920,
+    changePct: 2.5,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 4750-4860",
+    bosText: "CHoCH Bullish @ 4900",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 5120, tp1: 5020, buy: 4860, sl: 4700 },
+    zones: { demand: [4750, 4860], supply: [5045, 5145] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 4720 + i * 9 + Math.sin(i * 0.7) * 22;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 13 : -9));
+      return { o, h: Math.max(o, c) + 17, l: Math.min(o, c) - 17, c };
+    })
+  },
+  {
+    ticker: "JPFA",
+    name: "PT Japfa Comfeed Indonesia Tbk",
+    price: 1840,
+    changePct: 3.4,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.65x",
+    demandText: "Demand 1760-1810",
+    bosText: "BOS Bullish @ 1825",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1940, tp1: 1890, buy: 1810, sl: 1740 },
+    zones: { demand: [1760, 1810], supply: [1905, 1955] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1720 + i * 5.5 + Math.sin(i * 0.7) * 14;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 8 : -5));
+      return { o, h: Math.max(o, c) + 11, l: Math.min(o, c) - 11, c };
+    })
+  },
+  {
+    ticker: "AALI",
+    name: "PT Astra Agro Lestari Tbk",
+    price: 6450,
+    changePct: 2.4,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 6220-6360",
+    bosText: "CHoCH Bullish @ 6400",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 6720, tp1: 6585, buy: 6360, sl: 6150 },
+    zones: { demand: [6220, 6360], supply: [6610, 6750] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 6180 + i * 12 + Math.sin(i * 0.7) * 28;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 16 : -11));
+      return { o, h: Math.max(o, c) + 21, l: Math.min(o, c) - 21, c };
+    })
+  },
+  {
+    ticker: "LSIP",
+    name: "PT PP London Sumatra Indonesia Tbk",
+    price: 1045,
+    changePct: 3.5,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 995-1025",
+    bosText: "BOS Bullish @ 1035",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1105, tp1: 1075, buy: 1025, sl: 980 },
+    zones: { demand: [995, 1025], supply: [1082, 1112] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 970 + i * 3.4 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -4));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "DSNG",
+    name: "PT Dharma Satya Nusantara Tbk",
+    price: 885,
+    changePct: 4.1,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.65x",
+    demandText: "Demand 835-865",
+    bosText: "BOS Bullish @ 875",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 940, tp1: 912, buy: 865, sl: 825 },
+    zones: { demand: [835, 865], supply: [918, 945] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 815 + i * 3.2 + Math.sin(i * 0.7) * 8;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "TAPG",
+    name: "PT Triputra Agro Persada Tbk",
+    price: 785,
+    changePct: 3.3,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 745-770",
+    bosText: "BOS Bullish @ 780",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 830, tp1: 808, buy: 770, sl: 735 },
+    zones: { demand: [745, 770], supply: [812, 835] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 730 + i * 2.5 + Math.sin(i * 0.7) * 7;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+  {
+    ticker: "ACES",
+    name: "PT Aspirasi Hidup Indonesia Tbk",
+    price: 795,
+    changePct: 3.2,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 755-780",
+    bosText: "CHoCH Bullish @ 790",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 840, tp1: 818, buy: 780, sl: 745 },
+    zones: { demand: [755, 780], supply: [822, 845] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 740 + i * 2.5 + Math.sin(i * 0.7) * 7;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+  {
+    ticker: "MAPI",
+    name: "PT Mitra Adiperkasa Tbk",
+    price: 1485,
+    changePct: 2.8,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1425-1460",
+    bosText: "BOS Bullish @ 1475",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1560, tp1: 1522, buy: 1460, sl: 1405 },
+    zones: { demand: [1425, 1460], supply: [1530, 1570] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1400 + i * 4 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -4));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "MAPA",
+    name: "PT Map Aktif Adiperkasa Tbk",
+    price: 945,
+    changePct: 3.3,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 900-925",
+    bosText: "CHoCH Bullish @ 940",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1000, tp1: 972, buy: 925, sl: 885 },
+    zones: { demand: [900, 925], supply: [978, 1005] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 885 + i * 2.8 + Math.sin(i * 0.7) * 8;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 6, l: Math.min(o, c) - 6, c };
+    })
+  },
+  {
+    ticker: "ERAA",
+    name: "PT Erajaya Swasembada Tbk",
+    price: 428,
+    changePct: 4.4,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 85,
+    rr: "1.60x",
+    demandText: "Demand 402-418",
+    bosText: "BOS Bullish @ 424",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 456, tp1: 442, buy: 418, sl: 396 },
+    zones: { demand: [402, 418], supply: [445, 460] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 392 + i * 1.6 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "AUTO",
+    name: "PT Astra Otoparts Tbk",
+    price: 2260,
+    changePct: 2.3,
+    trendLabel: "AKUMULASI (69)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 2180-2230",
+    bosText: "CHoCH Bullish @ 2245",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2360, tp1: 2310, buy: 2230, sl: 2150 },
+    zones: { demand: [2180, 2230], supply: [2325, 2375] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2155 + i * 4.8 + Math.sin(i * 0.7) * 12;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -5));
+      return { o, h: Math.max(o, c) + 10, l: Math.min(o, c) - 10, c };
+    })
+  },
+  {
+    ticker: "GJTL",
+    name: "PT Gajah Tunggal Tbk",
+    price: 1185,
+    changePct: 4.9,
+    trendLabel: "UPTREND (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.70x",
+    demandText: "Demand 1110-1155",
+    bosText: "BOS Bullish @ 1175",
+    chartTag: "BSJP MOMENTUM · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 1265, tp1: 1225, buy: 1155, sl: 1095 },
+    zones: { demand: [1110, 1155], supply: [1235, 1275] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1080 + i * 4.8 + Math.sin(i * 0.7) * 11;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 7 : -4));
+      return { o, h: Math.max(o, c) + 9, l: Math.min(o, c) - 9, c };
+    })
+  },
+  {
+    ticker: "FILM",
+    name: "PT MD Entertainment Tbk",
+    price: 4120,
+    changePct: 5.6,
+    trendLabel: "BSJP MOMENTUM (77)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 88,
+    rr: "1.75x",
+    demandText: "Demand 3880-4020",
+    bosText: "BOS Bullish @ 4080",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 4380, tp1: 4250, buy: 4020, sl: 3820 },
+    zones: { demand: [3880, 4020], supply: [4280, 4420] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 3780 + i * 15 + Math.sin(i * 0.7) * 35;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 22 : -14));
+      return { o, h: Math.max(o, c) + 28, l: Math.min(o, c) - 28, c };
+    })
+  },
+  {
+    ticker: "SCMA",
+    name: "PT Surya Citra Media Tbk",
+    price: 146,
+    changePct: 5.0,
+    trendLabel: "UPTREND (70)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 83,
+    rr: "1.55x",
+    demandText: "Demand 136-142",
+    bosText: "BOS Bullish @ 144",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 158, tp1: 152, buy: 142, sl: 133 },
+    zones: { demand: [136, 142], supply: [153, 160] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 128 + i * 0.8 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "MNCN",
+    name: "PT Media Nusantara Citra Tbk",
+    price: 348,
+    changePct: 4.2,
+    trendLabel: "KONSOLIDASI (65)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.45x",
+    demandText: "Demand 326-340",
+    bosText: "CHoCH Bullish @ 345",
+    chartTag: "CHoCH BULLISH · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 372, tp1: 360, buy: 340, sl: 320 },
+    zones: { demand: [326, 340], supply: [362, 375] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 318 + i * 1.3 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "HEAL",
+    name: "PT Medikaloka Hermina Tbk",
+    price: 1420,
+    changePct: 2.9,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1360-1395",
+    bosText: "BOS Bullish @ 1410",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1495, tp1: 1458, buy: 1395, sl: 1340 },
+    zones: { demand: [1360, 1395], supply: [1465, 1505] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1335 + i * 3.8 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "MIKA",
+    name: "PT Mitra Keluarga Karyasehat Tbk",
+    price: 2780,
+    changePct: 2.2,
+    trendLabel: "AKUMULASI (69)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 2680-2740",
+    bosText: "CHoCH Bullish @ 2765",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2900, tp1: 2840, buy: 2740, sl: 2650 },
+    zones: { demand: [2680, 2740], supply: [2855, 2915] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2650 + i * 5.8 + Math.sin(i * 0.7) * 15;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 9 : -6));
+      return { o, h: Math.max(o, c) + 12, l: Math.min(o, c) - 12, c };
+    })
+  },
+  {
+    ticker: "SILO",
+    name: "PT Siloam International Hospitals Tbk",
+    price: 2890,
+    changePct: 3.2,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 2780-2840",
+    bosText: "CHoCH Bullish @ 2875",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 3020, tp1: 2955, buy: 2840, sl: 2740 },
+    zones: { demand: [2780, 2840], supply: [2970, 3040] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2740 + i * 6.8 + Math.sin(i * 0.7) * 16;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 10 : -7));
+      return { o, h: Math.max(o, c) + 13, l: Math.min(o, c) - 13, c };
+    })
+  },
+  {
+    ticker: "KLBF",
+    name: "PT Kalbe Farma Tbk",
+    price: 1545,
+    changePct: 2.0,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.40x",
+    demandText: "Demand 1490-1525",
+    bosText: "CHoCH Bullish @ 1535",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1615, tp1: 1580, buy: 1525, sl: 1470 },
+    zones: { demand: [1490, 1525], supply: [1590, 1625] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1475 + i * 3.2 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -4));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "ASII",
+    name: "PT Astra International Tbk",
+    price: 5125,
+    changePct: 2.5,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 4960-5060",
+    bosText: "BOS Bullish @ 5100",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 5325, tp1: 5225, buy: 5060, sl: 4900 },
+    zones: { demand: [4960, 5060], supply: [5250, 5350] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 4920 + i * 9.5 + Math.sin(i * 0.7) * 24;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 14 : -9));
+      return { o, h: Math.max(o, c) + 18, l: Math.min(o, c) - 18, c };
+    })
+  },
+  {
+    ticker: "UNTR",
+    name: "PT United Tractors Tbk",
+    price: 26450,
+    changePct: 2.3,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 25600-26100",
+    bosText: "CHoCH Bullish @ 26300",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 27400, tp1: 26925, buy: 26100, sl: 25300 },
+    zones: { demand: [25600, 26100], supply: [27050, 27550] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 25400 + i * 48 + Math.sin(i * 0.7) * 100;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 70 : -45));
+      return { o, h: Math.max(o, c) + 85, l: Math.min(o, c) - 85, c };
+    })
+  },
+  {
+    ticker: "CTRA",
+    name: "PT Ciputra Development Tbk",
+    price: 1245,
+    changePct: 3.3,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 1185-1220",
+    bosText: "BOS Bullish @ 1235",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1315, tp1: 1280, buy: 1220, sl: 1165 },
+    zones: { demand: [1185, 1220], supply: [1290, 1325] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1160 + i * 3.8 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "BSDE",
+    name: "PT Bumi Serpong Damai Tbk",
+    price: 1165,
+    changePct: 2.6,
+    trendLabel: "AKUMULASI (69)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 1110-1140",
+    bosText: "CHoCH Bullish @ 1155",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1225, tp1: 1195, buy: 1140, sl: 1090 },
+    zones: { demand: [1110, 1140], supply: [1205, 1235] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1095 + i * 3.2 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "PWON",
+    name: "PT Pakuwon Jati Tbk",
+    price: 446,
+    changePct: 3.2,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 420-436",
+    bosText: "CHoCH Bullish @ 442",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 472, tp1: 459, buy: 436, sl: 414 },
+    zones: { demand: [420, 436], supply: [462, 476] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 412 + i * 1.5 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "SMRA",
+    name: "PT Summarecon Agung Tbk",
+    price: 615,
+    changePct: 3.4,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 580-600",
+    bosText: "BOS Bullish @ 610",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 650, tp1: 632, buy: 600, sl: 572 },
+    zones: { demand: [580, 600], supply: [636, 655] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 568 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "GOTO",
+    name: "PT GoTo Gojek Tokopedia Tbk",
+    price: 68,
+    changePct: 6.3,
+    trendLabel: "BSJP MOMENTUM (76)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.75x",
+    demandText: "Demand 62-66",
+    bosText: "BOS Bullish @ 67",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 75, tp1: 71, buy: 66, sl: 60 },
+    zones: { demand: [62, 66], supply: [72, 76] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 58 + i * 0.45 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "BUKA",
+    name: "PT Bukalapak.com Tbk",
+    price: 126,
+    changePct: 5.0,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 82,
+    rr: "1.50x",
+    demandText: "Demand 116-122",
+    bosText: "BOS Bullish @ 124",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 138, tp1: 132, buy: 122, sl: 114 },
+    zones: { demand: [116, 122], supply: [133, 140] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 110 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "EMTK",
+    name: "PT Elang Mahkota Teknologi Tbk",
+    price: 468,
+    changePct: 4.0,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 440-456",
+    bosText: "CHoCH Bullish @ 464",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 498, tp1: 483, buy: 456, sl: 432 },
+    zones: { demand: [440, 456], supply: [486, 502] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 428 + i * 1.8 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "WIFI",
+    name: "PT Solusi Sinergi Digital Tbk",
+    price: 388,
+    changePct: 5.4,
+    trendLabel: "BSJP MOMENTUM (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.70x",
+    demandText: "Demand 360-376",
+    bosText: "BOS Bullish @ 384",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 420, tp1: 404, buy: 376, sl: 352 },
+    zones: { demand: [360, 376], supply: [408, 424] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 344 + i * 2 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "BELI",
+    name: "PT Global Digital Niaga Tbk",
+    price: 456,
+    changePct: 2.7,
+    trendLabel: "KONSOLIDASI (66)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 430-445",
+    bosText: "CHoCH Bullish @ 452",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 484, tp1: 470, buy: 445, sl: 422 },
+    zones: { demand: [430, 445], supply: [474, 488] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 420 + i * 1.6 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "WIRG",
+    name: "PT WIR ASIA Tbk",
+    price: 94,
+    changePct: 5.6,
+    trendLabel: "BSJP MOMENTUM (70)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 83,
+    rr: "1.55x",
+    demandText: "Demand 86-91",
+    bosText: "BOS Bullish @ 93",
+    chartTag: "BSJP MOMENTUM · SCALPING",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 103, tp1: 98, buy: 91, sl: 84 },
+    zones: { demand: [86, 91], supply: [99, 104] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 82 + i * 0.55 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "HEAL",
+    name: "PT Medikaloka Hermina Tbk",
+    price: 1420,
+    changePct: 2.9,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1360-1395",
+    bosText: "BOS Bullish @ 1410",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1495, tp1: 1458, buy: 1395, sl: 1340 },
+    zones: { demand: [1360, 1395], supply: [1465, 1505] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1335 + i * 3.8 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "MIKA",
+    name: "PT Mitra Keluarga Karyasehat Tbk",
+    price: 2780,
+    changePct: 2.2,
+    trendLabel: "AKUMULASI (69)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 2680-2740",
+    bosText: "CHoCH Bullish @ 2765",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 2900, tp1: 2840, buy: 2740, sl: 2650 },
+    zones: { demand: [2680, 2740], supply: [2855, 2915] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2650 + i * 5.8 + Math.sin(i * 0.7) * 15;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 9 : -6));
+      return { o, h: Math.max(o, c) + 12, l: Math.min(o, c) - 12, c };
+    })
+  },
+  {
+    ticker: "SILO",
+    name: "PT Siloam International Hospitals Tbk",
+    price: 2890,
+    changePct: 3.2,
+    trendLabel: "UPTREND (74)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 2780-2840",
+    bosText: "CHoCH Bullish @ 2875",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 3020, tp1: 2955, buy: 2840, sl: 2740 },
+    zones: { demand: [2780, 2840], supply: [2970, 3040] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 2740 + i * 6.8 + Math.sin(i * 0.7) * 16;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 10 : -7));
+      return { o, h: Math.max(o, c) + 13, l: Math.min(o, c) - 13, c };
+    })
+  },
+  {
+    ticker: "KLBF",
+    name: "PT Kalbe Farma Tbk",
+    price: 1545,
+    changePct: 2.0,
+    trendLabel: "AKUMULASI (68)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.40x",
+    demandText: "Demand 1490-1525",
+    bosText: "CHoCH Bullish @ 1535",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1615, tp1: 1580, buy: 1525, sl: 1470 },
+    zones: { demand: [1490, 1525], supply: [1590, 1625] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1475 + i * 3.2 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -4));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "ASII",
+    name: "PT Astra International Tbk",
+    price: 5125,
+    changePct: 2.5,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 4960-5060",
+    bosText: "BOS Bullish @ 5100",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 5325, tp1: 5225, buy: 5060, sl: 4900 },
+    zones: { demand: [4960, 5060], supply: [5250, 5350] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 4920 + i * 9.5 + Math.sin(i * 0.7) * 24;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 14 : -9));
+      return { o, h: Math.max(o, c) + 18, l: Math.min(o, c) - 18, c };
+    })
+  },
+  {
+    ticker: "UNTR",
+    name: "PT United Tractors Tbk",
+    price: 26450,
+    changePct: 2.3,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 25600-26100",
+    bosText: "CHoCH Bullish @ 26300",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 27400, tp1: 26925, buy: 26100, sl: 25300 },
+    zones: { demand: [25600, 26100], supply: [27050, 27550] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 25400 + i * 48 + Math.sin(i * 0.7) * 100;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 70 : -45));
+      return { o, h: Math.max(o, c) + 85, l: Math.min(o, c) - 85, c };
+    })
+  },
+  {
+    ticker: "CTRA",
+    name: "PT Ciputra Development Tbk",
+    price: 1245,
+    changePct: 3.3,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 1185-1220",
+    bosText: "BOS Bullish @ 1235",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1315, tp1: 1280, buy: 1220, sl: 1165 },
+    zones: { demand: [1185, 1220], supply: [1290, 1325] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1160 + i * 3.8 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "BSDE",
+    name: "PT Bumi Serpong Damai Tbk",
+    price: 1165,
+    changePct: 2.6,
+    trendLabel: "AKUMULASI (69)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 82,
+    rr: "1.45x",
+    demandText: "Demand 1110-1140",
+    bosText: "CHoCH Bullish @ 1155",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1225, tp1: 1195, buy: 1140, sl: 1090 },
+    zones: { demand: [1110, 1140], supply: [1205, 1235] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1095 + i * 3.2 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 5 : -3));
+      return { o, h: Math.max(o, c) + 7, l: Math.min(o, c) - 7, c };
+    })
+  },
+  {
+    ticker: "PWON",
+    name: "PT Pakuwon Jati Tbk",
+    price: 446,
+    changePct: 3.2,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 420-436",
+    bosText: "CHoCH Bullish @ 442",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 472, tp1: 459, buy: 436, sl: 414 },
+    zones: { demand: [420, 436], supply: [462, 476] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 412 + i * 1.5 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "SMRA",
+    name: "PT Summarecon Agung Tbk",
+    price: 615,
+    changePct: 3.4,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 580-600",
+    bosText: "BOS Bullish @ 610",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 650, tp1: 632, buy: 600, sl: 572 },
+    zones: { demand: [580, 600], supply: [636, 655] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 568 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "GOTO",
+    name: "PT GoTo Gojek Tokopedia Tbk",
+    price: 68,
+    changePct: 6.3,
+    trendLabel: "BSJP MOMENTUM (76)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.75x",
+    demandText: "Demand 62-66",
+    bosText: "BOS Bullish @ 67",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 75, tp1: 71, buy: 66, sl: 60 },
+    zones: { demand: [62, 66], supply: [72, 76] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 58 + i * 0.45 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "BUKA",
+    name: "PT Bukalapak.com Tbk",
+    price: 126,
+    changePct: 5.0,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 82,
+    rr: "1.50x",
+    demandText: "Demand 116-122",
+    bosText: "BOS Bullish @ 124",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 138, tp1: 132, buy: 122, sl: 114 },
+    zones: { demand: [116, 122], supply: [133, 140] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 110 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "EMTK",
+    name: "PT Elang Mahkota Teknologi Tbk",
+    price: 468,
+    changePct: 4.0,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 440-456",
+    bosText: "CHoCH Bullish @ 464",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 498, tp1: 483, buy: 456, sl: 432 },
+    zones: { demand: [440, 456], supply: [486, 502] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 428 + i * 1.8 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "WIFI",
+    name: "PT Solusi Sinergi Digital Tbk",
+    price: 388,
+    changePct: 5.4,
+    trendLabel: "BSJP MOMENTUM (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.70x",
+    demandText: "Demand 360-376",
+    bosText: "BOS Bullish @ 384",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 420, tp1: 404, buy: 376, sl: 352 },
+    zones: { demand: [360, 376], supply: [408, 424] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 344 + i * 2 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "BELI",
+    name: "PT Global Digital Niaga Tbk",
+    price: 456,
+    changePct: 2.7,
+    trendLabel: "KONSOLIDASI (66)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 430-445",
+    bosText: "CHoCH Bullish @ 452",
+    chartTag: "DEMAND ZONE · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 484, tp1: 470, buy: 445, sl: 422 },
+    zones: { demand: [430, 445], supply: [474, 488] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 420 + i * 1.6 + Math.sin(i * 0.7) * 5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "WIRG",
+    name: "PT WIR ASIA Tbk",
+    price: 94,
+    changePct: 5.6,
+    trendLabel: "BSJP MOMENTUM (70)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 83,
+    rr: "1.55x",
+    demandText: "Demand 86-91",
+    bosText: "BOS Bullish @ 93",
+    chartTag: "BSJP MOMENTUM · SCALPING",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 103, tp1: 98, buy: 91, sl: 84 },
+    zones: { demand: [86, 91], supply: [99, 104] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 82 + i * 0.55 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+ {
+    ticker: "DMAS",
+    name: "PT Puradelta Lestari Tbk",
+    price: 168,
+    changePct: 2.4,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 158-164",
+    bosText: "CHoCH Bullish @ 166",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 178, tp1: 173, buy: 164, sl: 154 },
+    zones: { demand: [158, 164], supply: [174, 180] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 156 + i * 0.6 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "LPKR",
+    name: "PT Lippo Karawaci Tbk",
+    price: 82,
+    changePct: 5.1,
+    trendLabel: "UPTREND (69)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 82,
+    rr: "1.50x",
+    demandText: "Demand 75-79",
+    bosText: "BOS Bullish @ 81",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 90, tp1: 86, buy: 79, sl: 73 },
+    zones: { demand: [75, 79], supply: [87, 91] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 72 + i * 0.45 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "DSSA",
+    name: "PT Dian Swastatika Sentosa Tbk",
+    price: 38200,
+    changePct: 3.1,
+    trendLabel: "UPTREND (76)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 87,
+    rr: "1.65x",
+    demandText: "Demand 36900-37700",
+    bosText: "BOS Bullish @ 38000",
+    chartTag: "BOS BULLISH · PREMIUM",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 39800, tp1: 39000, buy: 37700, sl: 36400 },
+    zones: { demand: [36900, 37700], supply: [39200, 40000] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 36500 + i * 80 + Math.sin(i * 0.7) * 180;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 110 : -75));
+      return { o, h: Math.max(o, c) + 140, l: Math.min(o, c) - 140, c };
+    })
+  },
+  {
+    ticker: "PANI",
+    name: "PT Pantai Indah Kapuk Dua Tbk",
+    price: 12450,
+    changePct: 3.8,
+    trendLabel: "UPTREND (77)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 88,
+    rr: "1.70x",
+    demandText: "Demand 11900-12200",
+    bosText: "BOS Bullish @ 12350",
+    chartTag: "BREAKOUT · VOLUME",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 13100, tp1: 12775, buy: 12200, sl: 11750 },
+    zones: { demand: [11900, 12200], supply: [12850, 13200] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 11700 + i * 34 + Math.sin(i * 0.7) * 75;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 48 : -30));
+      return { o, h: Math.max(o, c) + 60, l: Math.min(o, c) - 60, c };
+    })
+  },
+  {
+    ticker: "CBDK",
+    name: "PT Bangun Kosambi Sukses Tbk",
+    price: 7650,
+    changePct: 4.1,
+    trendLabel: "UPTREND (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.70x",
+    demandText: "Demand 7250-7480",
+    bosText: "BOS Bullish @ 7600",
+    chartTag: "BSJP MOMENTUM · UPTREND",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 8100, tp1: 7875, buy: 7480, sl: 7150 },
+    zones: { demand: [7250, 7480], supply: [7920, 8150] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 7100 + i * 24 + Math.sin(i * 0.7) * 55;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 35 : -22));
+      return { o, h: Math.max(o, c) + 45, l: Math.min(o, c) - 45, c };
+    })
+  },
+  {
+    ticker: "IMJS",
+    name: "PT Indomobil Multi Jasa Tbk",
+    price: 268,
+    changePct: 4.7,
+    trendLabel: "UPTREND (70)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 83,
+    rr: "1.50x",
+    demandText: "Demand 250-260",
+    bosText: "CHoCH Bullish @ 265",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 288, tp1: 278, buy: 260, sl: 244 },
+    zones: { demand: [250, 260], supply: [280, 290] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 242 + i * 1.2 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "CARE",
+    name: "PT Metro Healthcare Indonesia Tbk",
+    price: 148,
+    changePct: 5.7,
+    trendLabel: "BSJP MOMENTUM (72)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 84,
+    rr: "1.60x",
+    demandText: "Demand 136-143",
+    bosText: "BOS Bullish @ 146",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 162, tp1: 155, buy: 143, sl: 133 },
+    zones: { demand: [136, 143], supply: [156, 164] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 128 + i * 0.9 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "SIDO",
+    name: "PT Industri Jamu dan Farmasi Sido Muncul Tbk",
+    price: 595,
+    changePct: 2.6,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 565-582",
+    bosText: "BOS Bullish @ 590",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 630, tp1: 612, buy: 582, sl: 555 },
+    zones: { demand: [565, 582], supply: [616, 634] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 552 + i * 1.9 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {
+    ticker: "MAPB",
+    name: "PT MAP Boga Adiperkasa Tbk",
+    price: 1680,
+    changePct: 2.4,
+    trendLabel: "AKUMULASI (67)",
+    trendType: "up",
+    action: "Akumulasi Bertahap",
+    setup: "Demand Zone",
+    patternGroup: "Demand & BOS Bullish",
+    score: 81,
+    rr: "1.40x",
+    demandText: "Demand 1615-1655",
+    bosText: "CHoCH Bullish @ 1670",
+    chartTag: "DEMAND ZONE · AKUMULASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1755, tp1: 1718, buy: 1655, sl: 1595 },
+    zones: { demand: [1615, 1655], supply: [1725, 1765] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1600 + i * 3.6 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "LPPF",
+    name: "PT Matahari Department Store Tbk",
+    price: 1420,
+    changePct: 3.6,
+    trendLabel: "KONSOLIDASI (65)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 80,
+    rr: "1.45x",
+    demandText: "Demand 1350-1390",
+    bosText: "CHoCH Bullish @ 1410",
+    chartTag: "CHoCH BULLISH · KONSOLIDASI",
+    watchlist: false,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1495, tp1: 1458, buy: 1390, sl: 1330 },
+    zones: { demand: [1350, 1390], supply: [1465, 1505] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1335 + i * 3.8 + Math.sin(i * 0.7) * 10;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+      {
+    ticker: "BUVA",
+    name: "PT Bukit Uluwatu Villa Tbk",
+    price: 98,
+    changePct: 6.5,
+    trendLabel: "BSJP MOMENTUM (74)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 86,
+    rr: "1.70x",
+    demandText: "Demand 90-95",
+    bosText: "BOS Bullish @ 97",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 108, tp1: 103, buy: 95, sl: 88 },
+    zones: { demand: [90, 95], supply: [104, 110] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 84 + i * 0.6 + Math.sin(i * 0.7) * 2.5;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "INET",
+    name: "PT Sinergi Inti Andalan Prima Tbk",
+    price: 144,
+    changePct: 7.5,
+    trendLabel: "BSJP MOMENTUM (79)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 90,
+    rr: "1.85x",
+    demandText: "Demand 132-139",
+    bosText: "BOS Bullish @ 142",
+    chartTag: "BSJP MOMENTUM · HIGH VOL",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 158, tp1: 151, buy: 139, sl: 129 },
+    zones: { demand: [132, 139], supply: [152, 160] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 122 + i * 1 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "KRYA",
+    name: "PT Bangun Karya Perkasa Jaya Tbk",
+    price: 112,
+    changePct: 6.7,
+    trendLabel: "UPTREND (72)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 84,
+    rr: "1.60x",
+    demandText: "Demand 102-108",
+    bosText: "BOS Bullish @ 110",
+    chartTag: "SCALPING VOL · UPTREND",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 124, tp1: 118, buy: 108, sl: 100 },
+    zones: { demand: [102, 108], supply: [119, 125] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 96 + i * 0.7 + Math.sin(i * 0.7) * 3;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 3, l: Math.min(o, c) - 3, c };
+    })
+  },
+  {
+    ticker: "MINA",
+    name: "PT Sanurhasta Mitra Tbk",
+    price: 76,
+    changePct: 8.6,
+    trendLabel: "BSJP MOMENTUM (77)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 88,
+    rr: "1.80x",
+    demandText: "Demand 69-73",
+    bosText: "BOS Bullish @ 75",
+    chartTag: "BSJP MOMENTUM · VOL SPIKE",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 85, tp1: 80, buy: 73, sl: 67 },
+    zones: { demand: [69, 73], supply: [81, 86] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 63 + i * 0.55 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "RAAM",
+    name: "PT Tri Rahma Sentosa Tbk",
+    price: 264,
+    changePct: 5.6,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.55x",
+    demandText: "Demand 244-256",
+    bosText: "CHoCH Bullish @ 260",
+    chartTag: "CHoCH BULLISH · MOMENTUM",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 286, tp1: 275, buy: 256, sl: 238 },
+    zones: { demand: [244, 256], supply: [277, 288] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 232 + i * 1.4 + Math.sin(i * 0.7) * 4;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 3 : -2));
+      return { o, h: Math.max(o, c) + 4, l: Math.min(o, c) - 4, c };
+    })
+  },
+  {
+    ticker: "DOOH",
+    name: "PT Era Media Sejahtera Tbk",
+    price: 88,
+    changePct: 6.0,
+    trendLabel: "KONSOLIDASI (66)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Scalping Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 81,
+    rr: "1.50x",
+    demandText: "Demand 81-85",
+    bosText: "CHoCH Bullish @ 87",
+    chartTag: "SCALPING VOL · KONSOLIDASI",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 97, tp1: 92, buy: 85, sl: 79 },
+    zones: { demand: [81, 85], supply: [93, 98] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 76 + i * 0.55 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "CUAN",
+    name: "PT Petrindo Jaya Kreasi Tbk (Watchlist)",
+    price: 7850,
+    changePct: 5.4,
+    trendLabel: "UPTREND (79)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "BSJP Momentum",
+    patternGroup: "Momentum & Breakout",
+    score: 90,
+    rr: "1.80x",
+    demandText: "Demand 7500-7700",
+    bosText: "BOS Bullish @ 7800",
+    chartTag: "BSJP MOMENTUM · PREMIUM",
+    watchlist: true,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 8300, tp1: 8075, buy: 7700, sl: 7400 },
+    zones: { demand: [7500, 7700], supply: [8125, 8350] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 7350 + i * 24 + Math.sin(i * 0.7) * 55;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 35 : -22));
+      return { o, h: Math.max(o, c) + 45, l: Math.min(o, c) - 45, c };
+    })
+  },
+  {
+    ticker: "PGEO",
+    name: "PT Pertamina Geothermal Energy Tbk (Swing)",
+    price: 1140,
+    changePct: 2.7,
+    trendLabel: "UPTREND (73)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "BOS + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 85,
+    rr: "1.55x",
+    demandText: "Demand 1090-1120",
+    bosText: "BOS Bullish @ 1130",
+    chartTag: "BOS BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 1205, tp1: 1172, buy: 1120, sl: 1070 },
+    zones: { demand: [1090, 1120], supply: [1180, 1215] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 1065 + i * 3.5 + Math.sin(i * 0.7) * 9;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 6 : -4));
+      return { o, h: Math.max(o, c) + 8, l: Math.min(o, c) - 8, c };
+    })
+  },
+  {
+    ticker: "SMGA",
+    name: "PT Sumber Mineral Global Abadi Tbk",
+    price: 78,
+    changePct: 6.8,
+    trendLabel: "BSJP MOMENTUM (75)",
+    trendType: "up",
+    action: "Scalping / Momentum",
+    setup: "Breakout + Vol",
+    patternGroup: "Momentum & Breakout",
+    score: 87,
+    rr: "1.75x",
+    demandText: "Demand 71-75",
+    bosText: "BOS Bullish @ 77",
+    chartTag: "BSJP MOMENTUM · BREAKOUT",
+    watchlist: false,
+    bsjp: true,
+    demandZone: true,
+    levels: { swg: 87, tp1: 82, buy: 75, sl: 69 },
+    zones: { demand: [71, 75], supply: [83, 88] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 65 + i * 0.55 + Math.sin(i * 0.7) * 2;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 2 : -1));
+      return { o, h: Math.max(o, c) + 2, l: Math.min(o, c) - 2, c };
+    })
+  },
+  {
+    ticker: "MBMA",
+    name: "PT Merdeka Battery Materials Tbk (Swing)",
+    price: 535,
+    changePct: 3.1,
+    trendLabel: "UPTREND (71)",
+    trendType: "up",
+    action: "Pantau / Cicil",
+    setup: "CHoCH + Demand",
+    patternGroup: "Demand & BOS Bullish",
+    score: 84,
+    rr: "1.50x",
+    demandText: "Demand 505-525",
+    bosText: "CHoCH Bullish @ 530",
+    chartTag: "CHoCH BULLISH · DEMAND",
+    watchlist: true,
+    bsjp: false,
+    demandZone: true,
+    levels: { swg: 570, tp1: 552, buy: 525, sl: 495 },
+    zones: { demand: [505, 525], supply: [555, 575] },
+    candles: Array.from({ length: 22 }, (_, i) => {
+      const base = 490 + i * 2 + Math.sin(i * 0.7) * 6;
+      const o = Math.round(base);
+      const c = Math.round(base + (i % 2 === 0 ? 4 : -2));
+      return { o, h: Math.max(o, c) + 5, l: Math.min(o, c) - 5, c };
+    })
+  },
+  {  
+  let activeTab = "radar";
     let viewMode = "list";
     let groupByPattern = false;
     let isLocked = false;
