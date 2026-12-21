@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whale Radar — Saemologi</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #243047;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --danger-border: rgba(239, 68, 68, 0.45);
+      --danger-text: #fca5a5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .brand {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 18px;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .tab {
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: #1b2538;
+      color: var(--text);
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin: 12px 0 6px;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0c111b;
+      color: var(--text);
+      font-size: 14px;
+    }
+    .btn {
+      width: 100%;
+      margin-top: 16px;
+      padding: 12px 14px;
+      border: 0;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #04130d;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn.secondary {
+      background: #1b2538;
+      color: var(--text);
+      border: 1px solid var(--border);
+      margin-top: 10px;
+    }
+    .alert {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger-text);
+      font-size: 13px;
+      line-height: 1.45;
+      display: none;
+    }
+    .dashboard { display: none; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .meta {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      background: #0c111b;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="authView">
+      <h1 class="brand">Whale Radar</h1>
+      <p class="sub">Autentikasi member terpusat via Supabase</p>
+
+      <div class="tabs">
+        <button type="button" class="tab active" id="tabLogin">Masuk</button>
+        <button type="button" class="tab" id="tabRegister">Daftar</button>
+      </div>
+
+      <form id="authForm">
+        <label for="email">Email Member</label>
+        <input id="email" type="email" autocomplete="email" placeholder="saepudin@saemologi.com" required />
+
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required />
+
+        <div id="alertBox" class="alert"></div>
+
+        <button type="submit" class="btn" id="submitBtn">Akses Terminal Privat -></button>
+      </form>
+    </div>
+
+    <div id="dashboardView" class="dashboard">
+      <span class="badge">MEMBER AKTIF</span>
+      <h1 class="brand" style="margin-top:10px;">Whale Radar Terminal</h1>
+      <p class="sub">Sesi Supabase &amp; verifikasi RLS aktif.</p>
+      <div class="meta" id="memberMeta"></div>
+      <button type="button" class="btn secondary" id="logoutBtn">Keluar</button>
+    </div>
+  </div>
+
+  <script>
+    const SUPABASE_URL = "https://bgaiedjgxbiufzkfkidf.supabase.co";
+    const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_WVqc26LHAlmuFn_pjA7U-A_uUDyMjIz";
+    const SUPABASE_ANON_KEY = SUPABASE_PUBLISHABLE_KEY;
+
+    const alertBox = document.getElementById("alertBox");
+    const authView = document.getElementById("authView");
+    const dashboardView = document.getElementById("dashboardView");
+    const memberMeta = document.getElementById("memberMeta");
+    const authForm = document.getElementById("authForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const tabLogin = document.getElementById("tabLogin");
+    const tabRegister = document.getElementById("tabRegister");
+
+    let mode = "login";
+
+    function showAlert(msg) {
+      alertBox.textContent = msg;
+      alertBox.style.display = "block";
+    }
+
+    function hideAlert() {
+      alertBox.style.display = "none";
+      alertBox.textContent = "";
+    }
+
+    const activeKey = (SUPABASE_PUBLISHABLE_KEY || SUPABASE_ANON_KEY || "").trim();
+    const activeUrl = (SUPABASE_URL || "").trim();
+
+    if (!activeUrl.startsWith("https://") || activeKey.length < 15) {
+      showAlert("Konfigurasi Supabase belum diisi pada SUPABASE_URL dan SUPABASE_PUBLISHABLE_KEY.");
+    }
+
+    const sb = window.supabase.createClient(activeUrl, activeKey);
+
+    tabLogin.addEventListener("click", () => {
+      mode = "login";
+      tabLogin.classList.add("active");
+      tabRegister.classList.remove("active");
+      submitBtn.textContent = "Akses Terminal Privat ->";
+      hideAlert();
+    });
+
+    tabRegister.addEventListener("click", () => {
+      mode = "register";
+      tabRegister.classList.add("active");
+      tabLogin.classList.remove("active");
+      submitBtn.textContent = "Daftar Akun ->";
+      hideAlert();
+    });
+
+    async function verifyAndShowMember(session) {
+      const user = session.user;
+      const { data, error } = await sb
+        .from("members")
+        .select("id, email, nama, status, aktif_sampai")
+        .eq("id", user.id)
+        .single();
+
+      if (error || !data) {
+        await sb.auth.signOut();
+        showAlert("Akun terautentikasi, tetapi data member tidak ditemukan di tabel public.members.");
+        return;
+      }
+
+      const today = new Date().toISOString().slice(0, 10);
+      if (data.status !== "aktif" || (data.aktif_sampai && data.aktif_sampai < today)) {
+        await sb.auth.signOut();
+        showAlert("Status member tidak aktif atau masa berlaku sudah berakhir.");
+        return;
+      }
+
+      hideAlert();
+      authView.style.display = "none";
+      dashboardView.style.display = "block";
+      memberMeta.innerHTML =
+        "<strong>Nama:</strong> " + (data.nama || "-") + "<br>" +
+        "<strong>Email:</strong> " + (data.email || user.email) + "<br>" +
+        "<strong>Status:</strong> " + data.status + "<br>" +
+        "<strong>Aktif Sampai:</strong> " + (data.aktif_sampai || "-") + "<br>" +
+        "<strong>UID:</strong> " + data.id;
+    }
+
+    authForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      hideAlert();
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+
+      submitBtn.disabled = true;
+      try {
+        if (mode === "login") {
+          const { data, error } = await sb.auth.signInWithPassword({ email, password });
+          if (error) {
+            showAlert(error.message);
+            return;
+          }
+          if (data.session) {
+            await verifyAndShowMember(data.session);
+          }
+        } else {
+          const { error } = await sb.auth.signUp({ email, password });
+          if (error) {
+            showAlert(error.message);
+            return;
+          }
+          showAlert("Pendaftaran berhasil. Cek email konfirmasi atau aktifkan user di Supabase Auth.");
+        }
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+
+    document.getElementById("logoutBtn").addEventListener("click", async () => {
+      await sb.auth.signOut();
+      dashboardView.style.display = "none";
+      authView.style.display = "block";
+    });
+
+    sb.auth.getSession().then(({ data }) => {
+      if (data.session) {
+        verifyAndShowMember(data.session);
+      }
+    });
+  </script>
+</body>
+</html>
